@@ -11,8 +11,7 @@ public class Adulthood {
         int age = Integer.valueOf(scan.nextLine()) ;
         if (age>17) {
             System.out.println("You are an adult") ;
-        }
-        else {
+        } else {
             System.out.println("You are not an adult");
         }
             
