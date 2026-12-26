@@ -9,44 +9,31 @@ public class GradesAndPoints {
         int point = Integer.valueOf(scan.nextLine());
         if (point<0) {
             System.out.println("Grade: impossible!");
-        }
-        else if (point<50) {
+        } else if (point<50) {
             System.out.println("Grade: failed");
-        }
-        else if (point<51) {
+        } else if (point<51) {
             System.out.println("Grade: 1");
-        }
-        else if (point<60) {
+        } else if (point<60) {
             System.out.println("Grade: 1");
-        }
-        else if (point<61) {
+        } else if (point<61) {
             System.out.println("Grade: 2");
-        }
-        else if (point<70) {
+        } else if (point<70) {
             System.out.println("Grade: 2");
-        }
-         else if (point<71) {
+        } else if (point<71) {
             System.out.println("Grade: 3");
-        }
-        else if (point<80) {
+        } else if (point<80) {
             System.out.println("Grade: 3");
-        }
-        else if (point<81) {
+        } else if (point<81) {
             System.out.println("Grade: 4");
-        }
-        else if (point<90) {
+        } else if (point<90) {
             System.out.println("Grade: 4");
-        }
-        else if (point>90) {
+        } else if (point==90) {
             System.out.println("Grade: 5");
-        }
-        else if (point>99) {
+        } else if (point<100) {
             System.out.println("Grade: 5");
-        }
-        else if (point==100) {
+        } else if (point==100) {
             System.out.println("Grade: 5");
-        }
-        else if (point>100) {
+        } else if (point>100) {
             System.out.println("Grade: incredible!");
         }
 
